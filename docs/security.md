@@ -13,7 +13,7 @@ The local harness demonstrates the backend. A live deployment also needs the por
 
 ## Deployment assumptions
 
-The worker expects DB, DASHBOARD_OWNER, REPORT_OWNER and ALERT_WRAP_KEY. The test harness supplies disposable fixtures. Never reuse them in production. The browser script expects the original consent controls and portfolio section IDs. This repository excludes the live site, visitor records, account settings and infrastructure credentials.
+The worker expects DB, DASHBOARD_OWNER, REPORT_OWNER and ALERT_WRAP_KEY. The test harness supplies disposable fixtures. Never reuse them in production. The browser script expects the original consent controls and portfolio section IDs. This repository excludes the live site, raw visitor records, account settings and infrastructure credentials.
 
 ## Next improvements
 
