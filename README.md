@@ -4,6 +4,12 @@
 
 I wanted to know which projects people explored on [my portfolio](https://ayobamiodulaja.com) without asking them to identify themselves. I built a visit tracker that starts after opt-in, a private dashboard and an email alert for new sessions. I verified the first live alert by matching the dashboard entry to the message in my inbox.
 
+## Dashboard in production
+
+![Portfolio insights showing one opted-in visit, 15 seconds of active time and connected email alerts](docs/dashboard-summary.webp)
+
+One session counted as a single visit even though the visitor viewed both About and Projects. I cropped the individual visit log from this screenshot for privacy.
+
 This repository contains a sanitized version of the analytics code. I replaced production hostnames in the code, shortened the list of tracked links and generated a [dashboard preview](docs/dashboard.html) from synthetic data. Download the HTML file and open it locally to view it.
 
 ## Run the checks
