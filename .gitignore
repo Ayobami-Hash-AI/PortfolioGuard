@@ -1,0 +1,6 @@
+.env*
+*.sqlite*
+*.db*
+*.log
+node_modules/
+.dev.vars*

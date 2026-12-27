@@ -1,0 +1,1 @@
+{"name":"portfolioguard","private":true,"type":"module","scripts":{"test":"node test.mjs"},"engines":{"node":">=24"}}
